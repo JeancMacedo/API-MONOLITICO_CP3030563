@@ -1,0 +1,52 @@
+### Teste da API de Usuários
+
+### 1. GET - Teste da raiz
+GET http://localhost:3000/
+
+### 2. POST - Criar novo usuário
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "nome": "João Silva",
+  "email": "joao@example.com"
+}
+
+### 3. POST - Criar segundo usuário
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "nome": "Maria Santos",
+  "email": "maria@example.com"
+}
+
+### 4. POST - Criar terceiro usuário
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "nome": "Pedro Oliveira",
+  "email": "pedro@example.com"
+}
+
+### 5. GET - Listar todos os usuários
+GET http://localhost:3000/users
+
+### 6. GET - Buscar usuário por ID (ID=1)
+GET http://localhost:3000/users/1
+
+### 7. PUT - Atualizar usuário
+PUT http://localhost:3000/users/1
+Content-Type: application/json
+
+{
+  "nome": "João Silva Atualizado",
+  "status": "ativo"
+}
+
+### 8. DELETE - Marcar usuário como inativo
+DELETE http://localhost:3000/users/1
+
+### 9. GET - Listar usuários novamente (após delete)
+GET http://localhost:3000/users
